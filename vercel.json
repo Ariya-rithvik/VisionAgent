@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "buildCommand": "cd frontend && npm install && npm run build",
+  "installCommand": "npm install",
+  "outputDirectory": "frontend/dist",
+  "env": {
+    "VITE_STREAM_API_KEY": "@vite_stream_api_key",
+    "VITE_BACKEND_URL": "@vite_backend_url"
+  }
+}
